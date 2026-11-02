@@ -1,3 +1,4 @@
+
 export const getOrase = (list) => list.map((d) => d.oras)
 export const getNevizitate = (list) => list.filter((d) => !d.vizitat)
 export const totalZile = (list) => list.reduce((sum, d) => sum + d.zile, 0)

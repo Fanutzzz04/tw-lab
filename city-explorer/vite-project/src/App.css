@@ -69,3 +69,12 @@ button {
 .card.vizitat button {
   background: #10b981;
 }
+
+.card .btn-sterge {
+  margin-top: 0.4rem;
+  background: #ef4444;
+}
+
+.card.vizitat .btn-sterge {
+  background: #ef4444;
+}

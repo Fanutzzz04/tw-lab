@@ -10,5 +10,7 @@ export const sortDupaZile = (list) => [...list].sort((a, b) => b.zile - a.zile)
 
 export const marcheazaVizitat = (list, id) =>
   list.map((d) => (d.id === id ? { ...d, vizitat: !d.vizitat } : d))
-export const adaugaDestinatie = (list, d) => [...list, d]
+
+export const adaugaDestinatie = (list, destinatie) => [...list, destinatie]
+
 export const stergeDestinatie = (list, id) => list.filter((d) => d.id !== id)
